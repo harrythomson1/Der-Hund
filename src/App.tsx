@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useQuiz } from "./hooks/useQuiz";
 import WelcomeScreen from "./components/WelcomeScreen";
 import QuizScreen from "./components/QuizScreen";
+import ResultsScreen from "./components/ResultsScreen";
 
 export default function App() {
   const [hasStarted, setHasStarted] = useState(false);
@@ -23,25 +24,11 @@ export default function App() {
 
   if (quiz.isComplete) {
     return (
-      <main className="flex min-h-dvh flex-col
-        items-center justify-center gap-4 bg-[#FAF8F2]">
-
-        <h1 className="font-serif text-3xl font-bold">
-          Congratulations, Chloe!
-        </h1>
-
-        <p>
-          Score: {quiz.score}/{quiz.totalQuestions}
-        </p>
-
-        <button
-          onClick={handleRestart}
-          className="cursor-pointer rounded-lg
-            bg-stone-900 px-6 py-3 text-white"
-        >
-          Restart
-        </button>
-      </main>
+      <ResultsScreen
+        score={quiz.score}
+        totalQuestions={quiz.totalQuestions}
+        onRestart={handleRestart}
+      />
     );
   }
 

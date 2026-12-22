@@ -70,8 +70,8 @@ export default function ResultsScreen({
           <p className="text-sm leading-relaxed
             text-stone-600">
             {isPerfect
-              ? "An absolutely impeccable performance. Frankfurt is yours for the taking."
-              : "Despite some deeply concerning answers, the Institute has decided to award you a qualification anyway."}
+              ? "You're ready for Frankfurt Chloe. Exactly what I'd expect from a woman with a middle class background like yourself"
+              : "Even though you don't know the very basics of German, you're pretty so you've been given the certificate anyway."}
           </p>
         </header>
 
